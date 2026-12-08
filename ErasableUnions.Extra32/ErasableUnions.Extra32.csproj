@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFrameworks>net47;netstandard2.0;net10.0;net11.0</TargetFrameworks>
+		<LangVersion>15.0</LangVersion>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<MeziantouPolyfill_IncludedPolyfills>
+			|T:System.Diagnostics.UnreachableException
+			|T:System.Runtime.CompilerServices.CompilerFeatureRequiredAttribute
+			|T:System.Runtime.CompilerServices.IsClosedTypeAttribute
+			|T:System.Runtime.CompilerServices.IUnion
+			|T:System.Runtime.CompilerServices.UnionAttribute
+		</MeziantouPolyfill_IncludedPolyfills>
+		<MeziantouPolyfill_GenerateDebugFile>true</MeziantouPolyfill_GenerateDebugFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Meziantou.Polyfill" Version="1.0.174">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+	</ItemGroup>
+
+	<ItemGroup Condition="'$(TargetFrameworkIdentifier)' != '.NETCoreApp' ">
+		<PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.1.2" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\ErasableUnions.SourceGenerator\ErasableUnions.SourceGenerator.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+	</ItemGroup>
+
+</Project>
