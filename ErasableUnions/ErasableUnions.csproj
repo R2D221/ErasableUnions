@@ -15,6 +15,10 @@
 		<MeziantouPolyfill_GenerateDebugFile>true</MeziantouPolyfill_GenerateDebugFile>
 	</PropertyGroup>
 
+	<PropertyGroup>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+	</PropertyGroup>
+
 	<ItemGroup>
 		<PackageReference Include="Meziantou.Polyfill" Version="1.0.174">
 			<PrivateAssets>all</PrivateAssets>
