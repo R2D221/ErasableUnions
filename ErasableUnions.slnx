@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path=".editorconfig" />
+    <File Path="README.md" />
   </Folder>
   <Project Path="ErasableUnions.Extra32/ErasableUnions.Extra32.csproj" Id="86cf2f72-dcb6-4336-bc51-238802353c60" />
   <Project Path="ErasableUnions.Extra64/ErasableUnions.Extra64.csproj" Id="f47900f2-907a-470f-b93f-2f1f6adaaf69" />
